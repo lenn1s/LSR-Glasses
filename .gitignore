@@ -1,0 +1,39 @@
+# --- Personenbezogene Daten: NIE committen ---
+data/
+faces/
+known_faces/
+*.npy
+*.pkl
+embeddings*
+recordings/
+captures/
+
+# Bilder/Videos aus Tests
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+!docs/**/*.jpg
+!docs/**/*.jpeg
+!hardware/**/*.jpg
+
+# Secrets (WLAN-Passwort etc.)
+secrets.h
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arduino / PlatformIO
+.pio/
+build/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
